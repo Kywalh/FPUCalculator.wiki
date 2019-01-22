@@ -30,4 +30,4 @@ As a consequence, the result of normal carbs and FPU is a Dual Wave bolus with a
 
 Below is the main screen of the application:
 
-
+![FPU Calculator main screen](https://github.com/Kywalh/FPUCalculator/blob/master/FPU_mainscreen.png)
