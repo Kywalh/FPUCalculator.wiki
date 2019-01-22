@@ -16,11 +16,12 @@ As a consequence, the equivalent carbs is given by :
 Once calculated, the FPU (equivalent carbs coming from Fat and Proteins) can be taken into account for the insulin dosing introducing the Carb Ratio (CR) that defines how much insulin per g a DT1 person needs to inject.
 This insulin shall be injected as a Square Wave bolus (or equivalent additional basal rate) over a period of time defined by the following table:
 
-FPU < 1  : 3 hours
-FPU < 2  : 4 hours
-FPU < 3  : 5 hours
-FPU >= 3 : 8 hours
+* FPU < 1  : 3 hours
+* FPU < 2  : 4 hours
+* FPU < 3  : 5 hours
+* FPU >= 3 : 8 hours
 
 On top of the FPU, the normal carbs shall be taken into account also using a normal bolus shape.
 
 As a consequence, the result of normal carbs and FPU is a Dual Wave bolus with a normal bolus (N-W) for Carbs and a S-W bolus.
+
