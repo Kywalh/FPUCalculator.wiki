@@ -23,6 +23,11 @@ This insulin shall be injected as a Square Wave bolus (or equivalent additional 
 
 On top of the FPU, the normal carbs shall be taken into account also using a normal bolus shape.
 
-As a consequence, the result of normal carbs and FPU is a Dual Wave bolus with a normal bolus (N-W) for Carbs and a S-W bolus.
+As a consequence, the result of normal carbs and FPU is a Dual Wave bolus with a normal bolus (N-W) for Carbs and a S-W bolus for FPU.
 
 ![https://www.sciencedirect.com/science/article/pii/S0095454307000656](https://github.com/Kywalh/FPUCalculator/blob/master/Bolus-types.jpg)
+
+
+Below is the main screen of the application:
+
+
