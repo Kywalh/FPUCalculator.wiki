@@ -25,3 +25,4 @@ On top of the FPU, the normal carbs shall be taken into account also using a nor
 
 As a consequence, the result of normal carbs and FPU is a Dual Wave bolus with a normal bolus (N-W) for Carbs and a S-W bolus.
 
+![https://www.sciencedirect.com/science/article/pii/S0095454307000656](https://github.com/Kywalh/FPUCalculator/blob/master/Bolus-types.jpg)
