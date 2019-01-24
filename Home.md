@@ -1,3 +1,6 @@
+
+[![](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=GAPU99RTXJ6EW)
+
 # Welcome to the FPUCalculator wiki!
 
 
@@ -36,6 +39,4 @@ Below is the main screen of the application:
 **Important notes:**
 * If CR is left empty, the default value will be 255 for safety reasons
 * This methodology has been established and published for kids and teenagers
-
-[![](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=GAPU99RTXJ6EW)
 
